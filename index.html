@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="Explore fresher-friendly jobs and internships across India.">
+    <title>Beep Jobs — Start your career</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Beep Jobs home">
+        <span class="brand-mark" aria-hidden="true">b</span>
+        <span>beep<span class="brand-light">jobs</span></span>
+      </a>
+      <span class="header-note">Your next opportunity starts here</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">A better start to your career</p>
+        <h1 id="page-title">Find a job that gets you.</h1>
+        <p class="intro-copy">Explore fresher-friendly roles and internships from teams ready to meet you where you are.</p>
+      </section>
+
+      <section class="search-panel" aria-label="Filter job listings">
+        <div class="field search-field">
+          <label for="job-search">Search jobs</label>
+          <input id="job-search" name="q" type="search" placeholder="Job title or company" autocomplete="off">
+        </div>
+        <div class="field city-field">
+          <label for="city-filter">Location</label>
+          <select id="city-filter" name="city">
+            <option value="">All locations</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="results" aria-labelledby="results-heading">
+        <div class="results-heading">
+          <div>
+            <p class="eyebrow">Made for your first step</p>
+            <h2 id="results-heading">Fresh opportunities</h2>
+          </div>
+          <p id="result-count" class="result-count" aria-live="polite"></p>
+        </div>
+        <div id="status" class="status-message" role="status" aria-live="polite" aria-atomic="true">
+          <span class="loading-spinner" aria-hidden="true"></span>
+          <span>Loading jobs…</span>
+        </div>
+        <ul id="job-list" class="job-list" aria-busy="true"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Every career has a beginning. Find yours with Beep.</p>
+    </footer>
+  </body>
+</html>

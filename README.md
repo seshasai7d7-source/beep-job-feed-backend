@@ -38,3 +38,17 @@ results = search(jobs, city="Pune", role_contains="analyst")
 ```
 
 The original tests in `tests/` are intentionally unchanged.
+
+## Run the frontend locally
+
+The frontend is a static site and reads `data/jobs.json` directly. From the repository root, start a local static file server:
+
+```bash
+python -m http.server 8080
+```
+
+Open `http://127.0.0.1:8080/` in your browser. The frontend is served from the repository root; the data file remains available at `/data/jobs.json`.
+
+## Deploy the frontend to Vercel
+
+Import this repository into Vercel and use the repository root as the project root and static output directory. Set the framework preset to **Other** and leave the build command empty; `vercel.json` configures the output directory as `.`. Deploy the project root so both `index.html` and `data/jobs.json` are included.
