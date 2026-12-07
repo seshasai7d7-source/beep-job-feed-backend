@@ -1,0 +1,8 @@
+- City aliases were case-sensitive; normalized input before alias lookup.
+- Experience ranges used the last number; now the first/minimum number is used.
+- Duplicate matching was case-sensitive and did not clean tracking parameters.
+- Duplicate keys now normalize company, title, city, and URL tracking data.
+- Fresher eligibility still includes roles accepting up to one year.
+- Added `search(jobs, city=None, role_contains=None, fresher_only=True)`.
+- Added a standard-library HTTP API at `GET /jobs` with city and `q` filters.
+- API results are sorted by `posted_on`, newest first; no framework dependency added.
