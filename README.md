@@ -1,6 +1,10 @@
 # Job Feed – Beep Engineering Task
 
-A small Python job feed built from 325 fictional job posts.
+A Python-based job feed built from 325 fictional job posts. This project implements the Backend track requirements and includes an additional responsive frontend for exploring fresher-friendly job listings.
+
+**Live Frontend:** https://beep-job-feed-backend.vercel.app
+
+**GitHub Repository:** https://github.com/seshasai7d7-source/beep-job-feed-backend
 
 ## Run the tests
 
