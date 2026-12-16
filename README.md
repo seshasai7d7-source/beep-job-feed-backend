@@ -1,10 +1,16 @@
-# Job Feed – Beep Engineering Task
+# Beep | Python job search API
 
-A Python-based job feed built from 325 fictional job posts. This project implements the Backend track requirements and includes an additional responsive frontend for exploring fresher-friendly job listings.
+A searchable feed built from **325 fictional job posts** for the Beep backend engineering task. The HTTP server runs on Python’s standard library.
 
-**Live Frontend:** https://beep-job-feed-backend.vercel.app
+[Live frontend](https://beep-job-feed-backend.vercel.app) · [Run the API](#run-the-backend-api) · [Portfolio](https://kollaseshasai.vercel.app/) · [GitHub profile](https://github.com/seshasai7d7-source)
 
-**GitHub Repository:** https://github.com/seshasai7d7-source/beep-job-feed-backend
+## From query to results
+
+Try `GET /jobs?city=Pune&q=analyst` for entry-level analyst roles in Pune. Add `&fresher_only=false` to include roles requiring more experience.
+
+- [HTTP server](server.py) parses the query and returns JSON.
+- [Search logic](jobfeed/feed.py) normalizes city names, removes duplicates, and sorts the newest matches first.
+- The static frontend reads [sample data](data/jobs.json) directly, so the demo can run without a hosted Python process.
 
 ## Run the tests
 
